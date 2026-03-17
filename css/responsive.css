@@ -1,0 +1,294 @@
+/* ============================================
+   RESPONSIVE — Le Carnot Wimereux
+   ============================================ */
+
+/* ---- BREAKPOINTS ----
+   xs:  < 480px  (small mobile)
+   sm:  < 640px  (mobile)
+   md:  < 768px  (large mobile / small tablet)
+   lg:  < 1024px (tablet)
+   xl:  < 1280px (small laptop)
+   2xl: >= 1280px (desktop)
+   ---- */
+
+/* ============================================
+   TABLET & BELOW (< 1024px)
+   ============================================ */
+@media (max-width: 1023px) {
+  /* Nav */
+  .nav-links {
+    display: none;
+  }
+
+  .btn-nav {
+    display: none;
+  }
+
+  .nav-burger {
+    display: flex;
+  }
+
+  /* Hero */
+  .hero {
+    min-height: 90svh;
+  }
+
+  /* Stats grid */
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-4);
+  }
+
+  /* Footer grid */
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-10);
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+    max-width: 100%;
+  }
+
+  /* Split section */
+  .split-section,
+  .split-section.reverse {
+    grid-template-columns: 1fr;
+    direction: ltr;
+    min-height: auto;
+  }
+
+  .split-img {
+    height: 360px;
+  }
+
+  .split-content {
+    padding: var(--space-12) var(--space-8);
+  }
+
+  /* Gallery grid */
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ============================================
+   MOBILE (< 768px)
+   ============================================ */
+@media (max-width: 767px) {
+  /* Container */
+  .container {
+    padding: 0 var(--space-5);
+  }
+
+  /* Section */
+  .section {
+    padding: var(--space-16) 0;
+  }
+
+  .section-sm {
+    padding: var(--space-10) 0;
+  }
+
+  .section-lg {
+    padding: var(--space-20) 0;
+  }
+
+  /* Page header */
+  .page-header {
+    padding: calc(var(--nav-height) + var(--space-12)) 0 var(--space-10);
+  }
+
+  .page-header h1 {
+    font-size: var(--text-4xl);
+  }
+
+  /* Section header */
+  .section-header {
+    margin-bottom: var(--space-10);
+  }
+
+  /* Hero */
+  .hero {
+    min-height: 85svh;
+    align-items: flex-end;
+    padding-bottom: var(--space-16);
+  }
+
+  .hero h1 {
+    font-size: clamp(var(--text-3xl), 8vw, var(--text-5xl));
+  }
+
+  .hero-desc {
+    font-size: var(--text-base);
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero-scroll {
+    display: none;
+  }
+
+  /* Features grid */
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+
+  /* Split content */
+  .split-img {
+    height: 280px;
+  }
+
+  .split-content {
+    padding: var(--space-8) var(--space-5);
+  }
+
+  /* Stats */
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-2);
+  }
+
+  .stat-number {
+    font-size: var(--text-4xl);
+  }
+
+  /* Footer */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+
+  .footer-brand {
+    grid-column: auto;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--space-3);
+  }
+
+  .footer-legal {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  /* Form row */
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+
+  /* Gallery grid */
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-2);
+  }
+
+  /* Testimonials */
+  .testimonial-text {
+    font-size: var(--text-base);
+  }
+}
+
+/* ============================================
+   SMALL MOBILE (< 480px)
+   ============================================ */
+@media (max-width: 479px) {
+  .container {
+    padding: 0 var(--space-4);
+  }
+
+  .page-header h1 {
+    font-size: var(--text-3xl);
+  }
+
+  .section-title {
+    font-size: var(--text-3xl);
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .btn-lg {
+    padding: var(--space-3) var(--space-6);
+    font-size: var(--text-sm);
+  }
+}
+
+/* ============================================
+   LARGE SCREENS (>= 1280px)
+   ============================================ */
+@media (min-width: 1280px) {
+  .features-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* ============================================
+   MEDIUM SCREENS (768px - 1023px) — Tablet
+   ============================================ */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* Nav mobile: ajouter le bouton de réservation */
+  .nav-mobile-cta {
+    flex-direction: row;
+  }
+}
+
+/* ============================================
+   CONTACT / RESERVATION TWO-COLUMN GRIDS
+   ============================================ */
+@media (max-width: 767px) {
+  .contact-grid,
+  .resa-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* ============================================
+   PRINT
+   ============================================ */
+@media print {
+  .navbar,
+  .nav-burger,
+  .nav-mobile,
+  .hero-scroll,
+  .theme-toggle,
+  .footer-social {
+    display: none !important;
+  }
+
+  .hero {
+    min-height: auto;
+    page-break-after: always;
+  }
+
+  body {
+    font-size: 12pt;
+    background: white;
+    color: black;
+  }
+}

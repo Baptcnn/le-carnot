@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Réservez une table à la Brasserie Le Carnot de Wimereux — formulaire de réservation en ligne, groupes et événements acceptés. Ouvert 7j/7.">
+  <title>Réservation Restaurant — Brasserie Le Carnot Wimereux</title>
+  <link rel="icon" href="assets/favicons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/theme-toggle.js"></script>
+</head>
+<body>
+
+  <div id="navbar-placeholder"></div>
+
+  <main id="main-content">
+
+    <header class="page-header">
+      <div class="container">
+        <nav aria-label="Fil d'Ariane" class="breadcrumb" style="justify-content:center;">
+          <a href="index.html">Accueil</a>
+          <span class="breadcrumb-sep">/</span>
+          <a href="restaurant.html">Restaurant</a>
+          <span class="breadcrumb-sep">/</span>
+          <span aria-current="page">Réservation</span>
+        </nav>
+        <span class="page-header-tag">Brasserie Le Carnot</span>
+        <h1>Réserver<br><em style="font-style:italic;font-family:var(--font-display);">une table</em></h1>
+        <p>Déjeuner, dîner, événement ou groupe — reservez votre table en quelques clics.</p>
+      </div>
+    </header>
+
+    <section class="section" aria-labelledby="resa-resto-title">
+      <div class="container">
+        <div class="resa-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-16);align-items:start;">
+
+          <!-- Formulaire réservation -->
+          <div class="reveal-left">
+            <h2 id="resa-resto-title" style="font-family:var(--font-display);font-size:var(--text-3xl);font-weight:700;margin-bottom:var(--space-2);">Votre réservation</h2>
+            <p style="color:var(--text-secondary);font-size:var(--text-sm);margin-bottom:var(--space-8);">
+              Remplissez ce formulaire, nous vous confirmons la disponibilité sous quelques heures.
+            </p>
+
+            <form data-validate-form novalidate aria-label="Formulaire de réservation restaurant">
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="resa-prenom">Prénom <span aria-hidden="true">*</span></label>
+                  <input id="resa-prenom" type="text" class="form-input" placeholder="Jean" data-validate="required" aria-describedby="resa-prenom-error" autocomplete="given-name" required>
+                  <span id="resa-prenom-error" class="form-error" role="alert"></span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="resa-nom">Nom <span aria-hidden="true">*</span></label>
+                  <input id="resa-nom" type="text" class="form-input" placeholder="Dupont" data-validate="required" aria-describedby="resa-nom-error" autocomplete="family-name" required>
+                  <span id="resa-nom-error" class="form-error" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="resa-email">Email <span aria-hidden="true">*</span></label>
+                <input id="resa-email" type="email" class="form-input" placeholder="jean.dupont@email.com" data-validate="email" aria-describedby="resa-email-error" autocomplete="email" required>
+                <span id="resa-email-error" class="form-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="resa-tel">Téléphone <span aria-hidden="true">*</span></label>
+                <input id="resa-tel" type="tel" class="form-input" placeholder="+33 6 xx xx xx xx" data-validate="required" aria-describedby="resa-tel-error" autocomplete="tel" required>
+                <span id="resa-tel-error" class="form-error" role="alert"></span>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="resa-date">Date <span aria-hidden="true">*</span></label>
+                  <input id="resa-date" type="date" class="form-input" data-validate="required" aria-describedby="resa-date-error" required>
+                  <span id="resa-date-error" class="form-error" role="alert"></span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="resa-service">Service <span aria-hidden="true">*</span></label>
+                  <select id="resa-service" class="form-select" data-validate="required">
+                    <option value="">-- Choisir --</option>
+                    <option value="dejeuner">Déjeuner (12h-14h)</option>
+                    <option value="diner">Dîner (19h-21h30)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="resa-couverts">Nombre de couverts <span aria-hidden="true">*</span></label>
+                  <select id="resa-couverts" class="form-select" data-validate="required">
+                    <option value="">-- Couverts --</option>
+                    <option value="1">1 personne</option>
+                    <option value="2">2 personnes</option>
+                    <option value="3">3 personnes</option>
+                    <option value="4">4 personnes</option>
+                    <option value="5">5 personnes</option>
+                    <option value="6">6 personnes</option>
+                    <option value="7-10">7 à 10 personnes</option>
+                    <option value="11+">Plus de 10 personnes</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="resa-occasion">Occasion</label>
+                  <select id="resa-occasion" class="form-select">
+                    <option value="">-- Optionnel --</option>
+                    <option value="anniversaire">Anniversaire</option>
+                    <option value="business">Repas d'affaires</option>
+                    <option value="famille">Repas en famille</option>
+                    <option value="romantique">Dîner romantique</option>
+                    <option value="autre">Autre</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="resa-allergies">Allergies / Régimes / Demandes particulières</label>
+                <textarea id="resa-allergies" class="form-textarea" placeholder="Intolérance au gluten, végétarien, chaise haute, anniversaire avec gâteau…" rows="3"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg" style="width:100%;" data-original-text="Confirmer ma réservation">
+                Confirmer ma réservation
+              </button>
+
+              <div class="form-success" role="status" aria-live="polite" style="margin-top:var(--space-4);">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="width:20px;height:20px;flex-shrink:0;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                Demande envoyée ! Nous vous confirmons votre table sous quelques heures.
+              </div>
+
+              <p style="font-size:var(--text-xs);color:var(--text-tertiary);margin-top:var(--space-3);">
+                * Champs obligatoires. La réservation sera confirmée par email ou téléphone.
+              </p>
+            </form>
+          </div>
+
+          <!-- Infos -->
+          <div class="reveal-right">
+            <h3 style="font-family:var(--font-display);font-size:var(--text-2xl);font-weight:700;margin-bottom:var(--space-6);">Informations pratiques</h3>
+
+            <div style="display:flex;flex-direction:column;gap:var(--space-5);">
+
+              <div style="padding:var(--space-5);background:var(--bg-secondary);border-radius:var(--radius-xl);border:1px solid var(--border-color);">
+                <h4 style="font-weight:600;margin-bottom:var(--space-3);">🕐 Horaires</h4>
+                <ul style="font-size:var(--text-sm);color:var(--text-secondary);display:flex;flex-direction:column;gap:var(--space-2);">
+                  <li><strong>Déjeuner :</strong> 12h00 — 14h00</li>
+                  <li><strong>Dîner :</strong> 19h00 — 21h30</li>
+                  <li><strong>Salon de thé :</strong> 14h30 — 18h00</li>
+                  <li style="color:var(--color-teal);font-weight:500;">Ouvert 7 jours / 7</li>
+                </ul>
+              </div>
+
+              <div style="padding:var(--space-5);background:var(--bg-secondary);border-radius:var(--radius-xl);border:1px solid var(--border-color);">
+                <h4 style="font-weight:600;margin-bottom:var(--space-3);">📋 Nos menus</h4>
+                <ul style="font-size:var(--text-sm);color:var(--text-secondary);display:flex;flex-direction:column;gap:var(--space-2);">
+                  <li>Plat du jour : <strong>11€</strong></li>
+                  <li>Menu Carnot : <strong>16,90€</strong></li>
+                  <li>Menu Mer : <strong>30€</strong></li>
+                  <li>À la carte disponible</li>
+                </ul>
+              </div>
+
+              <div style="padding:var(--space-5);background:var(--bg-secondary);border-radius:var(--radius-xl);border:1px solid var(--border-color);">
+                <h4 style="font-weight:600;margin-bottom:var(--space-3);">🍽️ Spécialités</h4>
+                <ul style="font-size:var(--text-sm);color:var(--text-secondary);display:flex;flex-direction:column;gap:var(--space-2);">
+                  <li>Welsh (spécialité maison)</li>
+                  <li>Moules marinières</li>
+                  <li>Plateaux de fruits de mer</li>
+                  <li>Poissons frais du jour</li>
+                  <li>Potjevleesch, Burger maison</li>
+                </ul>
+              </div>
+
+              <div style="padding:var(--space-5);background:rgba(201,165,90,0.1);border-radius:var(--radius-xl);border:1px solid rgba(201,165,90,0.3);">
+                <h4 style="font-weight:600;color:var(--color-gold-dark);margin-bottom:var(--space-2);">📞 Réservation directe</h4>
+                <p style="font-size:var(--text-sm);color:var(--text-secondary);margin-bottom:var(--space-3);">Pour une réponse immédiate, appelez-nous directement :</p>
+                <a href="tel:+33321324104" class="btn btn-primary" style="width:100%;justify-content:center;">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="width:16px;height:16px;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                  +33 (0)3 21 32 41 04
+                </a>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/interactions.js"></script>
+</body>
+</html>

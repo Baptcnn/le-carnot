@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contactez l'Hôtel Villa Des 2 Caps Le Carnot à Wimereux — réservation chambre, renseignements, devis séminaire. Tél : +33 3 21 32 41 04. 12 rue Carnot, Wimereux.">
+  <title>Contact & Réservation — Le Carnot Wimereux | Hôtel Villa Des 2 Caps</title>
+  <link rel="icon" href="assets/favicons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/theme-toggle.js"></script>
+</head>
+<body>
+
+  <div id="navbar-placeholder"></div>
+
+  <main id="main-content">
+
+    <header class="page-header">
+      <div class="container">
+        <nav aria-label="Fil d'Ariane" class="breadcrumb" style="justify-content:center;">
+          <a href="index.html">Accueil</a>
+          <span class="breadcrumb-sep">/</span>
+          <span aria-current="page">Contact</span>
+        </nav>
+        <span class="page-header-tag">Réservation & Contact</span>
+        <h1>Contactez-nous &<br><em style="font-style:italic;font-family:var(--font-display);">réservez</em></h1>
+        <p>Notre équipe est disponible 24h/24 pour répondre à vos questions et vous aider à planifier votre séjour.</p>
+      </div>
+    </header>
+
+    <section class="section" aria-labelledby="contact-main-title">
+      <div class="container">
+        <h2 id="contact-main-title" class="visually-hidden">Formulaire et coordonnées</h2>
+        <div class="contact-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-16);align-items:start;">
+
+          <!-- Formulaire -->
+          <div class="reveal-left">
+            <h3 style="font-family:var(--font-display);font-size:var(--text-3xl);font-weight:700;margin-bottom:var(--space-2);">Réserver une chambre</h3>
+            <p style="color:var(--text-secondary);font-size:var(--text-sm);margin-bottom:var(--space-8);">
+              Remplissez ce formulaire et nous vous répondrons sous 24h avec la disponibilité et le tarif.
+            </p>
+
+            <form data-validate-form novalidate aria-label="Formulaire de réservation chambre">
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="contact-prenom">Prénom <span aria-hidden="true">*</span></label>
+                  <input id="contact-prenom" type="text" class="form-input" placeholder="Jean" data-validate="required" aria-describedby="prenom-error" autocomplete="given-name" required>
+                  <span id="prenom-error" class="form-error" role="alert"></span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="contact-nom">Nom <span aria-hidden="true">*</span></label>
+                  <input id="contact-nom" type="text" class="form-input" placeholder="Dupont" data-validate="required" aria-describedby="nom-error" autocomplete="family-name" required>
+                  <span id="nom-error" class="form-error" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-email">Email <span aria-hidden="true">*</span></label>
+                <input id="contact-email" type="email" class="form-input" placeholder="jean.dupont@email.com" data-validate="email" aria-describedby="email-error" autocomplete="email" required>
+                <span id="email-error" class="form-error" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-tel">Téléphone</label>
+                <input id="contact-tel" type="tel" class="form-input" placeholder="+33 6 xx xx xx xx" data-validate="phone" aria-describedby="tel-error" autocomplete="tel">
+                <span id="tel-error" class="form-error" role="alert"></span>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="contact-arrivee">Arrivée <span aria-hidden="true">*</span></label>
+                  <input id="contact-arrivee" type="date" class="form-input" data-validate="required" aria-describedby="arrivee-error" required>
+                  <span id="arrivee-error" class="form-error" role="alert"></span>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="contact-depart">Départ <span aria-hidden="true">*</span></label>
+                  <input id="contact-depart" type="date" class="form-input" data-validate="required" aria-describedby="depart-error" required>
+                  <span id="depart-error" class="form-error" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="contact-chambre">Type de chambre</label>
+                  <select id="contact-chambre" class="form-select">
+                    <option value="">-- Choisir --</option>
+                    <option value="simple">Simple (dès 75€)</option>
+                    <option value="double">Double (dès 90€)</option>
+                    <option value="triple">Triple (dès 105€)</option>
+                    <option value="suite">Suite (dès 120€)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="contact-personnes">Nb de personnes</label>
+                  <select id="contact-personnes" class="form-select">
+                    <option value="1">1 personne</option>
+                    <option value="2" selected>2 personnes</option>
+                    <option value="3">3 personnes</option>
+                    <option value="4">4 personnes</option>
+                    <option value="5+">5 personnes et +</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="contact-message">Message / Demandes particulières</label>
+                <textarea id="contact-message" class="form-textarea" placeholder="Animaux, parking, lit bébé, régimes alimentaires, occasion spéciale…" rows="4"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg" style="width:100%;" data-original-text="Envoyer ma demande">
+                Envoyer ma demande
+              </button>
+
+              <div class="form-success" role="status" aria-live="polite" style="margin-top:var(--space-4);">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="width:20px;height:20px;flex-shrink:0;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                Votre demande a bien été envoyée ! Nous vous répondons sous 24h.
+              </div>
+
+              <p style="font-size:var(--text-xs);color:var(--text-tertiary);margin-top:var(--space-3);">
+                * Champs obligatoires. Vos données sont traitées conformément à notre
+                <a href="politique-confidentialite.html" style="color:var(--color-navy);">politique de confidentialité</a>.
+              </p>
+            </form>
+          </div>
+
+          <!-- Coordonnées -->
+          <div class="reveal-right">
+            <h3 style="font-family:var(--font-display);font-size:var(--text-3xl);font-weight:700;margin-bottom:var(--space-8);">Nos coordonnées</h3>
+
+            <div style="display:flex;flex-direction:column;gap:var(--space-6);">
+
+              <div style="display:flex;gap:var(--space-4);">
+                <div style="width:44px;height:44px;border-radius:var(--radius-lg);background:rgba(201,165,90,0.15);display:flex;align-items:center;justify-content:center;color:var(--color-gold);flex-shrink:0;">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="width:22px;height:22px;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                </div>
+                <div>
+                  <strong style="display:block;margin-bottom:var(--space-1);">Adresse</strong>
+                  <p style="color:var(--text-secondary);font-size:var(--text-sm);">12, Rue Carnot<br>62930 Wimereux, France</p>
+                </div>
+              </div>
+
+              <div style="display:flex;gap:var(--space-4);">
+                <div style="width:44px;height:44px;border-radius:var(--radius-lg);background:rgba(201,165,90,0.15);display:flex;align-items:center;justify-content:center;color:var(--color-gold);flex-shrink:0;">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="width:22px;height:22px;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                </div>
+                <div>
+                  <strong style="display:block;margin-bottom:var(--space-1);">Téléphone</strong>
+                  <a href="tel:+33321324104" style="color:var(--color-navy);font-size:var(--text-lg);font-weight:600;">+33 (0)3 21 32 41 04</a>
+                  <p style="color:var(--text-tertiary);font-size:var(--text-xs);margin-top:2px;">Réception 24h/24</p>
+                </div>
+              </div>
+
+              <div style="display:flex;gap:var(--space-4);">
+                <div style="width:44px;height:44px;border-radius:var(--radius-lg);background:rgba(201,165,90,0.15);display:flex;align-items:center;justify-content:center;color:var(--color-gold);flex-shrink:0;">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="width:22px;height:22px;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                </div>
+                <div>
+                  <strong style="display:block;margin-bottom:var(--space-1);">Email</strong>
+                  <a href="mailto:contact@lecarnot.com" style="color:var(--color-navy);font-weight:500;">contact@lecarnot.com</a>
+                </div>
+              </div>
+
+              <div style="display:flex;gap:var(--space-4);">
+                <div style="width:44px;height:44px;border-radius:var(--radius-lg);background:rgba(201,165,90,0.15);display:flex;align-items:center;justify-content:center;color:var(--color-gold);flex-shrink:0;">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="width:22px;height:22px;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <div>
+                  <strong style="display:block;margin-bottom:var(--space-1);">Horaires réception</strong>
+                  <p style="color:var(--text-secondary);font-size:var(--text-sm);">24h/24, 7j/7</p>
+                  <p style="color:var(--text-secondary);font-size:var(--text-sm);">Check-in dès 16h00 — Check-out avant 11h00</p>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Map placeholder -->
+            <div style="margin-top:var(--space-8);border-radius:var(--radius-xl);overflow:hidden;height:260px;background:var(--bg-tertiary);border:1px solid var(--border-color);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:var(--space-3);">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="width:40px;height:40px;color:var(--color-gold);"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+              <p style="color:var(--text-secondary);font-size:var(--text-sm);text-align:center;">12, Rue Carnot — 62930 Wimereux</p>
+              <a href="https://maps.google.com/?q=12+Rue+Carnot+62930+Wimereux" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+                Ouvrir dans Google Maps
+              </a>
+            </div>
+
+            <!-- Accès -->
+            <div style="margin-top:var(--space-8);padding:var(--space-6);background:var(--bg-secondary);border-radius:var(--radius-xl);border:1px solid var(--border-color);">
+              <h4 style="font-family:var(--font-display);font-size:var(--text-lg);font-weight:700;margin-bottom:var(--space-4);">Accès & Transports</h4>
+              <ul style="display:flex;flex-direction:column;gap:var(--space-2);font-size:var(--text-sm);color:var(--text-secondary);">
+                <li><strong>Train :</strong> Gare de Wimereux (10 min à pied)</li>
+                <li><strong>Voiture :</strong> A16 sortie Wimereux — Parking sur place</li>
+                <li><strong>Aéroport Le Touquet :</strong> 40 min</li>
+                <li><strong>Aéroport Lille :</strong> 1h40 — <strong>Beauvais :</strong> 1h50</li>
+                <li><strong>Eurostar/Tunnel :</strong> Calais à 40 min</li>
+              </ul>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/interactions.js"></script>
+</body>
+</html>

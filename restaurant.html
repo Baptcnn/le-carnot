@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Brasserie Le Carnot à Wimereux — Welsh, moules, plateaux de fruits de mer, cuisine du terroir. Ouvert 7j/7. Menus dès 16,90€. Réservation en ligne.">
+  <title>Restaurant & Brasserie — Le Carnot Wimereux | Cuisine du terroir</title>
+  <link rel="icon" href="assets/favicons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style>
+    .menu-card {
+      padding: var(--space-6);
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-xl);
+      transition: border-color var(--transition-base), box-shadow var(--transition-base);
+    }
+    .menu-card:hover { border-color: var(--color-gold); box-shadow: var(--shadow-md); }
+    .menu-card-price {
+      font-family: var(--font-display);
+      font-size: var(--text-2xl);
+      font-weight: 700;
+      color: var(--color-navy);
+    }
+    [data-theme="dark"] .menu-card-price { color: var(--color-gold); }
+    .dish-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: var(--space-4);
+      padding: var(--space-3) 0;
+      border-bottom: 1px dashed var(--border-color);
+    }
+    .dish-row:last-child { border-bottom: none; }
+    .dish-name { font-weight: var(--font-medium); color: var(--text-primary); }
+    .dish-desc { font-size: var(--text-xs); color: var(--text-tertiary); margin-top: 2px; }
+    .dish-price { font-weight: var(--font-semibold); color: var(--color-gold-dark); white-space: nowrap; flex-shrink: 0; }
+    [data-theme="dark"] .dish-price { color: var(--color-gold-light); }
+    .hours-table { width: 100%; border-collapse: collapse; }
+    .hours-table td { padding: var(--space-3) var(--space-4); font-size: var(--text-sm); border-bottom: 1px solid var(--border-color); }
+    .hours-table tr:last-child td { border-bottom: none; }
+    .hours-table td:first-child { color: var(--text-secondary); }
+    .hours-table td:last-child { font-weight: var(--font-semibold); text-align: right; }
+  </style>
+  <script src="js/theme-toggle.js"></script>
+</head>
+<body>
+
+  <div id="navbar-placeholder"></div>
+
+  <main id="main-content">
+
+    <!-- Page Header -->
+    <header class="page-header">
+      <div class="container">
+        <nav aria-label="Fil d'Ariane" class="breadcrumb" style="justify-content:center;">
+          <a href="index.html">Accueil</a>
+          <span class="breadcrumb-sep">/</span>
+          <span aria-current="page">Restaurant</span>
+        </nav>
+        <span class="page-header-tag">Brasserie & Gastronomie</span>
+        <h1>La Brasserie<br><em style="font-style:italic;font-family:var(--font-display);">Le Carnot</em></h1>
+        <p>Cuisine du terroir, produits frais et locaux — une table chaleureuse au cœur de Wimereux.</p>
+      </div>
+    </header>
+
+    <!-- Intro restaurant -->
+    <section class="section" aria-labelledby="resto-intro-title">
+      <div class="container">
+        <div class="split-section">
+          <div class="split-img img-zoom-container reveal-left">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80"
+                 alt="Salle du restaurant Brasserie Le Carnot Wimereux" loading="lazy" width="800" height="600">
+          </div>
+          <div class="split-content reveal-right">
+            <span class="section-tag">Notre table</span>
+            <h2 id="resto-intro-title">Une brasserie ancrée<br>dans son terroir</h2>
+            <span class="gold-line-left"></span>
+            <p style="color:var(--text-secondary);line-height:var(--leading-relaxed);margin-bottom:var(--space-5);">
+              La Brasserie Le Carnot vous accueille dans un cadre chaleureux et convivial,
+              pour un déjeuner ou un dîner qui célèbre les saveurs de la Côte d'Opale.
+              Notre chef compose chaque jour une ardoise de saison, privilégiant les circuits
+              courts et les producteurs locaux.
+            </p>
+            <p style="color:var(--text-secondary);line-height:var(--leading-relaxed);margin-bottom:var(--space-8);">
+              La salle de 70 couverts s'ouvre à vous du lundi au dimanche, midi et soir.
+              L'après-midi, la brasserie se transforme en salon de thé : crêpes, gaufres,
+              glaces et boissons chaudes.
+            </p>
+            <a href="reservation-restaurant.html" class="btn btn-primary">Réserver une table</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horaires & Infos -->
+    <section class="section section-sand" aria-labelledby="horaires-title">
+      <div class="container">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:var(--space-8);">
+
+          <div class="reveal">
+            <span class="section-tag">Horaires</span>
+            <h2 id="horaires-title" style="font-family:var(--font-display);font-size:var(--text-3xl);font-weight:700;margin-bottom:var(--space-6);">Ouvert 7j/7</h2>
+            <table class="hours-table" aria-label="Horaires d'ouverture">
+              <tbody>
+                <tr><td>Petit-déjeuner</td><td>7h00 — 10h00</td></tr>
+                <tr><td>Déjeuner</td><td>12h00 — 14h00</td></tr>
+                <tr><td>Salon de thé</td><td>14h30 — 18h00</td></tr>
+                <tr><td>Dîner</td><td>19h00 — 21h30</td></tr>
+              </tbody>
+            </table>
+            <p style="font-size:var(--text-xs);color:var(--text-tertiary);margin-top:var(--space-4);">
+              Ouvert tous les jours, y compris les jours fériés.
+            </p>
+          </div>
+
+          <div class="reveal delay-100">
+            <span class="section-tag">Réservation</span>
+            <h2 style="font-family:var(--font-display);font-size:var(--text-3xl);font-weight:700;margin-bottom:var(--space-6);">Réservez votre table</h2>
+            <p style="color:var(--text-secondary);font-size:var(--text-sm);line-height:var(--leading-relaxed);margin-bottom:var(--space-5);">
+              La réservation est recommandée, particulièrement en week-end et en saison.
+              Nous pouvons accueillir des groupes sur demande.
+            </p>
+            <div style="display:flex;flex-direction:column;gap:var(--space-3);">
+              <a href="reservation-restaurant.html" class="btn btn-primary">Formulaire en ligne</a>
+              <a href="tel:+33321324104" class="btn btn-ghost">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" style="width:16px;height:16px;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                +33 (0)3 21 32 41 04
+              </a>
+            </div>
+          </div>
+
+          <div class="reveal delay-200">
+            <span class="section-tag">Infos pratiques</span>
+            <h2 style="font-family:var(--font-display);font-size:var(--text-3xl);font-weight:700;margin-bottom:var(--space-6);">Capacité & Accès</h2>
+            <ul style="display:flex;flex-direction:column;gap:var(--space-3);list-style:none;">
+              <li style="display:flex;align-items:center;gap:var(--space-3);font-size:var(--text-sm);color:var(--text-secondary);">
+                <span style="color:var(--color-gold);font-size:var(--text-lg);">✓</span> 70 couverts en salle
+              </li>
+              <li style="display:flex;align-items:center;gap:var(--space-3);font-size:var(--text-sm);color:var(--text-secondary);">
+                <span style="color:var(--color-gold);font-size:var(--text-lg);">✓</span> Terrasse en saison
+              </li>
+              <li style="display:flex;align-items:center;gap:var(--space-3);font-size:var(--text-sm);color:var(--text-secondary);">
+                <span style="color:var(--color-gold);font-size:var(--text-lg);">✓</span> Menu végétarien disponible
+              </li>
+              <li style="display:flex;align-items:center;gap:var(--space-3);font-size:var(--text-sm);color:var(--text-secondary);">
+                <span style="color:var(--color-gold);font-size:var(--text-lg);">✓</span> Accessible PMR
+              </li>
+              <li style="display:flex;align-items:center;gap:var(--space-3);font-size:var(--text-sm);color:var(--text-secondary);">
+                <span style="color:var(--color-gold);font-size:var(--text-lg);">✓</span> Groupes & séminaires
+              </li>
+              <li style="display:flex;align-items:center;gap:var(--space-3);font-size:var(--text-sm);color:var(--text-secondary);">
+                <span style="color:var(--color-gold);font-size:var(--text-lg);">✓</span> Carte des vins sélectionnée
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Menus -->
+    <section class="section" aria-labelledby="menus-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Nos formules</span>
+          <h2 id="menus-title">Menus & Formules</h2>
+          <p>Cuisine fait-maison, élaborée avec des produits frais. L'ardoise change chaque semaine.</p>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--space-6);">
+
+          <div class="menu-card reveal delay-100">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--space-4);">
+              <div>
+                <span class="section-tag" style="margin-bottom:var(--space-1);">Formule</span>
+                <h3 style="font-family:var(--font-display);font-size:var(--text-2xl);font-weight:700;">Plat du jour</h3>
+              </div>
+              <span class="menu-card-price">11€</span>
+            </div>
+            <p style="font-size:var(--text-sm);color:var(--text-secondary);margin-bottom:var(--space-4);">
+              Un plat différent chaque jour, préparé avec les produits du marché.
+            </p>
+            <div class="dish-row">
+              <div><div class="dish-name">Plat du jour</div><div class="dish-desc">Selon l'ardoise du chef</div></div>
+              <span class="dish-price">11€</span>
+            </div>
+          </div>
+
+          <div class="menu-card reveal delay-200" style="border-color:var(--color-gold);">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--space-4);">
+              <div>
+                <span class="section-tag" style="margin-bottom:var(--space-1);">Populaire</span>
+                <h3 style="font-family:var(--font-display);font-size:var(--text-2xl);font-weight:700;">Menu Carnot</h3>
+              </div>
+              <span class="menu-card-price">16,90€</span>
+            </div>
+            <p style="font-size:var(--text-sm);color:var(--text-secondary);margin-bottom:var(--space-4);">
+              Entrée + Plat ou Plat + Dessert. Le meilleur rapport qualité-prix de la brasserie.
+            </p>
+            <div class="dish-row">
+              <div><div class="dish-name">Entrée</div><div class="dish-desc">Salade, soupe ou terrine du moment</div></div>
+              <span class="dish-price">incl.</span>
+            </div>
+            <div class="dish-row">
+              <div><div class="dish-name">Plat</div><div class="dish-desc">Welsh, moules ou plat du jour</div></div>
+              <span class="dish-price">incl.</span>
+            </div>
+            <div class="dish-row">
+              <div><div class="dish-name">Dessert</div><div class="dish-desc">Tarte du jour, glace ou fromage</div></div>
+              <span class="dish-price">incl.</span>
+            </div>
+          </div>
+
+          <div class="menu-card reveal delay-300">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--space-4);">
+              <div>
+                <span class="section-tag" style="margin-bottom:var(--space-1);">Premium</span>
+                <h3 style="font-family:var(--font-display);font-size:var(--text-2xl);font-weight:700;">Menu Mer</h3>
+              </div>
+              <span class="menu-card-price">30€</span>
+            </div>
+            <p style="font-size:var(--text-sm);color:var(--text-secondary);margin-bottom:var(--space-4);">
+              Le meilleur de la mer en formule complète. Fruits de mer selon arrivage.
+            </p>
+            <div class="dish-row">
+              <div><div class="dish-name">Plateau de fruits de mer</div><div class="dish-desc">Huîtres, crevettes, bulots, moules</div></div>
+              <span class="dish-price">incl.</span>
+            </div>
+            <div class="dish-row">
+              <div><div class="dish-name">Poisson du jour</div><div class="dish-desc">Frais, selon arrivage</div></div>
+              <span class="dish-price">incl.</span>
+            </div>
+            <div class="dish-row">
+              <div><div class="dish-name">Dessert & café</div><div class="dish-desc">Tarte, glace ou crème</div></div>
+              <span class="dish-price">incl.</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Spécialités -->
+    <section class="section section-dark" aria-labelledby="specialites-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag" style="color:var(--color-gold-light);">À la carte</span>
+          <h2 id="specialites-title" style="color:var(--color-white);">Nos spécialités maison</h2>
+          <p style="color:rgba(255,255,255,0.72);">Des recettes du terroir et des créations du chef, renouvelées à l'ardoise.</p>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--space-5);">
+          <article class="card reveal delay-100" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);">
+            <div class="card-img img-zoom-container">
+              <img src="https://images.unsplash.com/photo-1481931098730-318b6f776db0?w=600&q=80"
+                   alt="Welsh fromage fondu - spécialité Le Carnot" loading="lazy" width="600" height="400">
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Incontournable</span>
+              <h3 style="color:var(--color-white);">Le Welsh</h3>
+              <p style="color:rgba(255,255,255,0.65);">Pain grillé, jambon, cheddar fondu à la bière. La signature de la maison, déclinable en nature, jambon ou bacon.</p>
+            </div>
+          </article>
+          <article class="card reveal delay-200" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);">
+            <div class="card-img img-zoom-container">
+              <img src="https://images.unsplash.com/photo-1534080564583-6be75777b70a?w=600&q=80"
+                   alt="Plateau fruits de mer côte d'opale" loading="lazy" width="600" height="400">
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Fruits de mer</span>
+              <h3 style="color:var(--color-white);">Plateaux de la Côte</h3>
+              <p style="color:rgba(255,255,255,0.65);">Huîtres, moules, crevettes, bulots, langoustines… La mer dans votre assiette, selon arrivage.</p>
+            </div>
+          </article>
+          <article class="card reveal delay-300" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);">
+            <div class="card-img img-zoom-container">
+              <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=600&q=80"
+                   alt="Moules frites brasserie Le Carnot" loading="lazy" width="600" height="400">
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Terroir</span>
+              <h3 style="color:var(--color-white);">Moules & Frites</h3>
+              <p style="color:rgba(255,255,255,0.65);">Moules marinières fraîches, frites dorées maison. Un classique balnéaire dans les règles de l'art.</p>
+            </div>
+          </article>
+          <article class="card reveal delay-400" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.1);">
+            <div class="card-img img-zoom-container">
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80"
+                   alt="Burger maison brasserie Le Carnot" loading="lazy" width="600" height="400">
+            </div>
+            <div class="card-body">
+              <span class="card-tag">Maison</span>
+              <h3 style="color:var(--color-white);">Burger Maison</h3>
+              <p style="color:rgba(255,255,255,0.65);">Steak haché local, cheddar, légumes frais, pain brioche artisanal. Servi avec frites ou salade.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Petit déjeuner -->
+    <section class="section" id="petit-dejeuner" aria-labelledby="pdej-resto-title">
+      <div class="container">
+        <div class="split-section reverse">
+          <div class="split-img img-zoom-container reveal-right">
+            <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?w=800&q=80"
+                 alt="Petit-déjeuner continental Brasserie Le Carnot" loading="lazy" width="800" height="600">
+          </div>
+          <div class="split-content reveal-left">
+            <span class="section-tag">Le matin</span>
+            <h2 id="pdej-resto-title">Le petit-déjeuner<br>des résidents</h2>
+            <span class="gold-line-left"></span>
+            <p style="color:var(--text-secondary);line-height:var(--leading-relaxed);margin-bottom:var(--space-5);">
+              Servi en salle de <strong>7h00 à 10h00</strong> (en chambre jusqu'à 10h30),
+              notre buffet continental met en valeur les produits locaux et artisanaux :
+            </p>
+            <ul style="color:var(--text-secondary);font-size:var(--text-sm);line-height:var(--leading-loose);margin-bottom:var(--space-8);">
+              <li>Pains, viennoiseries, pâtisseries — charcuteries &amp; fromages locaux</li>
+              <li>Céréales, salade de fruits frais, confitures, miel, jus de fruits</li>
+              <li>Thé, café, chocolat chaud</li>
+            </ul>
+            <div style="display:flex;gap:var(--space-6);align-items:center;flex-wrap:wrap;">
+              <div>
+                <div style="font-family:var(--font-display);font-size:var(--text-3xl);font-weight:700;color:var(--color-navy);">11€</div>
+                <div style="font-size:var(--text-xs);color:var(--text-tertiary);">en salle</div>
+              </div>
+              <div>
+                <div style="font-family:var(--font-display);font-size:var(--text-3xl);font-weight:700;color:var(--color-navy);">14€</div>
+                <div style="font-size:var(--text-xs);color:var(--text-tertiary);">en chambre</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section-sand" aria-label="Réservation restaurant">
+      <div class="container" style="text-align:center;max-width:560px;">
+        <div class="reveal">
+          <span class="section-tag">Réservez votre table</span>
+          <h2 style="font-family:var(--font-display);font-size:var(--text-4xl);font-weight:700;margin-bottom:var(--space-5);">Une envie de brasserie ?</h2>
+          <span class="gold-line"></span>
+          <p style="color:var(--text-secondary);margin-bottom:var(--space-8);">
+            La réservation est recommandée le week-end et en haute saison. Nous accueillons
+            également les groupes et les séminaires.
+          </p>
+          <div style="display:flex;gap:var(--space-4);justify-content:center;flex-wrap:wrap;">
+            <a href="reservation-restaurant.html" class="btn btn-primary btn-lg">Réserver en ligne</a>
+            <a href="tel:+33321324104" class="btn btn-outline btn-lg">Appeler</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/interactions.js"></script>
+</body>
+</html>

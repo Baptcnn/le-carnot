@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Photos de l'Hôtel Villa Des 2 Caps et du Restaurant Le Carnot à Wimereux — chambres, restaurant, façade Belle Époque, Côte d'Opale.">
+  <title>Photos — Le Carnot Wimereux | Hôtel Villa Des 2 Caps & Restaurant</title>
+  <link rel="icon" href="assets/favicons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style>
+    .photo-filters {
+      display: flex;
+      gap: var(--space-3);
+      flex-wrap: wrap;
+      margin-bottom: var(--space-10);
+    }
+    .filter-btn {
+      padding: var(--space-2) var(--space-5);
+      border: 1.5px solid var(--border-color);
+      border-radius: var(--radius-full);
+      font-size: var(--text-sm);
+      font-weight: var(--font-medium);
+      color: var(--text-secondary);
+      background: var(--bg-card);
+      cursor: pointer;
+      transition: all var(--transition-base);
+    }
+    .filter-btn:hover, .filter-btn.active {
+      background: var(--color-navy);
+      color: white;
+      border-color: var(--color-navy);
+    }
+    [data-theme="dark"] .filter-btn:hover,
+    [data-theme="dark"] .filter-btn.active {
+      background: var(--color-gold);
+      color: var(--color-dark);
+      border-color: var(--color-gold);
+    }
+    .masonry-grid {
+      columns: 3;
+      column-gap: var(--space-4);
+    }
+    @media (max-width: 1023px) { .masonry-grid { columns: 2; } }
+    @media (max-width: 639px)  { .masonry-grid { columns: 1; } }
+    .masonry-item {
+      break-inside: avoid;
+      margin-bottom: var(--space-4);
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      position: relative;
+      cursor: pointer;
+    }
+    .masonry-item img {
+      width: 100%;
+      display: block;
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .masonry-item:hover img { transform: scale(1.04); }
+    .masonry-item-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(27,58,82,0);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background var(--transition-base);
+    }
+    .masonry-item:hover .masonry-item-overlay {
+      background: rgba(27,58,82,0.4);
+    }
+    .masonry-item-overlay svg {
+      width: 32px; height: 32px;
+      color: white;
+      opacity: 0;
+      transform: scale(0.7);
+      transition: opacity var(--transition-base), transform var(--transition-base);
+    }
+    .masonry-item:hover .masonry-item-overlay svg { opacity: 1; transform: scale(1); }
+  </style>
+  <script src="js/theme-toggle.js"></script>
+</head>
+<body>
+
+  <div id="navbar-placeholder"></div>
+
+  <main id="main-content">
+
+    <header class="page-header">
+      <div class="container">
+        <nav aria-label="Fil d'Ariane" class="breadcrumb" style="justify-content:center;">
+          <a href="index.html">Accueil</a>
+          <span class="breadcrumb-sep">/</span>
+          <span aria-current="page">Photos</span>
+        </nav>
+        <span class="page-header-tag">Galerie</span>
+        <h1>Photos de<br><em style="font-style:italic;font-family:var(--font-display);">l'établissement</em></h1>
+        <p>Découvrez l'hôtel, le restaurant et les alentours de Wimereux en images.</p>
+      </div>
+    </header>
+
+    <section class="section" aria-labelledby="galerie-title">
+      <div class="container">
+
+        <div class="photo-filters reveal" role="group" aria-label="Filtres galerie">
+          <button class="filter-btn active" data-filter="all" type="button">Tout voir</button>
+          <button class="filter-btn" data-filter="hotel" type="button">L'Hôtel</button>
+          <button class="filter-btn" data-filter="chambres" type="button">Chambres</button>
+          <button class="filter-btn" data-filter="restaurant" type="button">Restaurant</button>
+          <button class="filter-btn" data-filter="wimereux" type="button">Wimereux</button>
+        </div>
+
+        <div class="masonry-grid" role="list">
+
+          <div class="masonry-item reveal" role="listitem"
+               data-lightbox="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1200&q=90"
+               data-caption="Hall d'entrée — Hôtel Villa Des 2 Caps" data-category="hotel">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=700&q=80"
+                 alt="Hall d'entrée Hôtel Villa Des 2 Caps Wimereux" loading="lazy" width="700" height="500">
+            <div class="masonry-item-overlay" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
+            </div>
+          </div>
+
+          <div class="masonry-item reveal delay-100" role="listitem"
+               data-lightbox="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&q=90"
+               data-caption="Chambre double élégante" data-category="chambres">
+            <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=700&q=80"
+                 alt="Chambre double élégante Le Carnot" loading="lazy" width="700" height="500">
+            <div class="masonry-item-overlay" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
+            </div>
+          </div>
+
+          <div class="masonry-item reveal delay-200" role="listitem"
+               data-lightbox="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=90"
+               data-caption="Brasserie Le Carnot" data-category="restaurant">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80"
+                 alt="Salle de la brasserie Le Carnot Wimereux" loading="lazy" width="700" height="460">
+            <div class="masonry-item-overlay" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
+            </div>
+          </div>
+
+          <div class="masonry-item reveal delay-100" role="listitem"
+               data-lightbox="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=90"
+               data-caption="Plage et digue de Wimereux" data-category="wimereux">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=700&q=80"
+                 alt="Plage de Wimereux Côte d'Opale" loading="lazy" width="700" height="550">
+            <div class="masonry-item-overlay" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
+            </div>
+          </div>
+
+          <div class="masonry-item reveal delay-200" role="listitem"
+               data-lightbox="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=1200&q=90"
+               data-caption="Chambre double — vue sur Wimereux" data-category="chambres">
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=700&q=80"
+                 alt="Chambre double vue extérieure Wimereux" loading="lazy" width="700" height="480">
+            <div class="masonry-item-overlay" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
+            </div>
+          </div>
+
+          <div class="masonry-item reveal" role="listitem"
+               data-lightbox="https://images.unsplash.com/photo-1481931098730-318b6f776db0?w=1200&q=90"
+               data-caption="Welsh — spécialité de la maison" data-category="restaurant">
+            <img src="https://images.unsplash.com/photo-1481931098730-318b6f776db0?w=700&q=80"
+                 alt="Spécialité Welsh brasserie Le Carnot" loading="lazy" width="700" height="520">
+            <div class="masonry-item-overlay" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
+            </div>
+          </div>
+
+          <div class="masonry-item reveal delay-100" role="listitem"
+               data-lightbox="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=1200&q=90"
+               data-caption="Façade Belle Époque de l'hôtel" data-category="hotel">
+            <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=700&q=80"
+                 alt="Façade hôtel Belle Époque Wimereux" loading="lazy" width="700" height="460">
+            <div class="masonry-item-overlay" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
+            </div>
+          </div>
+
+          <div class="masonry-item reveal delay-200" role="listitem"
+               data-lightbox="https://images.unsplash.com/photo-1534080564583-6be75777b70a?w=1200&q=90"
+               data-caption="Plateau de fruits de mer" data-category="restaurant">
+            <img src="https://images.unsplash.com/photo-1534080564583-6be75777b70a?w=700&q=80"
+                 alt="Plateau de fruits de mer Côte d'Opale" loading="lazy" width="700" height="500">
+            <div class="masonry-item-overlay" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
+            </div>
+          </div>
+
+          <div class="masonry-item reveal" role="listitem"
+               data-lightbox="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1200&q=90"
+               data-caption="Suite — Hôtel Le Carnot" data-category="chambres">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=700&q=80"
+                 alt="Suite hôtel Le Carnot Wimereux" loading="lazy" width="700" height="480">
+            <div class="masonry-item-overlay" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/></svg>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/interactions.js"></script>
+  <script>
+    // Filter functionality
+    document.addEventListener('DOMContentLoaded', function () {
+      var filterBtns = document.querySelectorAll('.filter-btn');
+      var items = document.querySelectorAll('.masonry-item');
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          filterBtns.forEach(function (b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          var filter = btn.getAttribute('data-filter');
+
+          items.forEach(function (item) {
+            if (filter === 'all' || item.getAttribute('data-category') === filter) {
+              item.style.display = '';
+            } else {
+              item.style.display = 'none';
+            }
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>

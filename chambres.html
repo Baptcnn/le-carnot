@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Chambres élégantes de l'Hôtel Villa Des 2 Caps à Wimereux — Simple, Double, Triple, Suite. Dès 75€/nuit. WiFi, TV LED, salle de bain, plateau courtoisie.">
+  <title>Chambres — Le Carnot Wimereux | Hôtel Villa Des 2 Caps ★★★</title>
+  <link rel="icon" href="assets/favicons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style>
+    .room-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-2xl);
+      overflow: hidden;
+      transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+    }
+    .room-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-xl);
+      border-color: var(--color-gold);
+    }
+    .room-amenities {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+      margin: var(--space-4) 0;
+    }
+    .amenity-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-1);
+      padding: var(--space-1) var(--space-3);
+      background: var(--bg-tertiary);
+      border-radius: var(--radius-full);
+      font-size: var(--text-xs);
+      color: var(--text-secondary);
+      font-weight: var(--font-medium);
+    }
+  </style>
+  <script src="js/theme-toggle.js"></script>
+</head>
+<body>
+
+  <div id="navbar-placeholder"></div>
+
+  <main id="main-content">
+
+    <!-- Page Header -->
+    <header class="page-header">
+      <div class="container">
+        <nav aria-label="Fil d'Ariane" class="breadcrumb" style="justify-content:center;">
+          <a href="index.html">Accueil</a>
+          <span class="breadcrumb-sep">/</span>
+          <a href="hotel.html">L'Hôtel</a>
+          <span class="breadcrumb-sep">/</span>
+          <span aria-current="page">Chambres</span>
+        </nav>
+        <span class="page-header-tag">28 chambres élégantes</span>
+        <h1>Nos chambres<br><em style="font-style:italic;font-family:var(--font-display);">Élégantes</em></h1>
+        <p>Confort contemporain et charme Belle Époque — chaque chambre raconte une histoire.</p>
+      </div>
+    </header>
+
+    <!-- Chambres Grid -->
+    <section class="section" aria-labelledby="chambres-title">
+      <div class="container">
+        <div class="section-header reveal" style="margin-bottom:var(--space-12);">
+          <h2 id="chambres-title" class="visually-hidden">Nos types de chambres</h2>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:var(--space-8);">
+
+          <!-- Chambre Simple -->
+          <article class="room-card reveal delay-100">
+            <div class="card-img img-zoom-container">
+              <img
+                src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=700&q=80"
+                alt="Chambre simple élégante Hôtel Le Carnot Wimereux"
+                loading="lazy" width="700" height="480"
+              >
+            </div>
+            <div class="card-body">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:var(--space-3);">
+                <div>
+                  <span class="card-tag">Standard</span>
+                  <h3>Chambre Simple</h3>
+                </div>
+                <div style="text-align:right;">
+                  <div style="font-family:var(--font-display);font-size:var(--text-2xl);font-weight:700;color:var(--color-navy);">75€</div>
+                  <div style="font-size:var(--text-xs);color:var(--text-tertiary);">/nuit</div>
+                </div>
+              </div>
+              <p style="font-size:var(--text-sm);color:var(--text-secondary);margin-bottom:var(--space-4);">
+                Chambre confortable idéale pour un voyageur seul. Décoration soignée aux
+                couleurs de la côte, literie de qualité.
+              </p>
+              <div class="room-amenities">
+                <span class="amenity-badge">🛁 Douche ou baignoire</span>
+                <span class="amenity-badge">📺 TV LED</span>
+                <span class="amenity-badge">📶 WiFi gratuit</span>
+                <span class="amenity-badge">☕ Plateau courtoisie</span>
+                <span class="amenity-badge">💨 Sèche-cheveux</span>
+              </div>
+              <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:var(--space-4);">Réserver</a>
+            </div>
+          </article>
+
+          <!-- Chambre Double -->
+          <article class="room-card reveal delay-200">
+            <div class="card-img img-zoom-container">
+              <img
+                src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=700&q=80"
+                alt="Chambre double élégante Hôtel Le Carnot Wimereux"
+                loading="lazy" width="700" height="480"
+              >
+            </div>
+            <div class="card-body">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:var(--space-3);">
+                <div>
+                  <span class="card-tag">Confort</span>
+                  <h3>Chambre Double</h3>
+                </div>
+                <div style="text-align:right;">
+                  <div style="font-family:var(--font-display);font-size:var(--text-2xl);font-weight:700;color:var(--color-navy);">90€</div>
+                  <div style="font-size:var(--text-xs);color:var(--text-tertiary);">/nuit</div>
+                </div>
+              </div>
+              <p style="font-size:var(--text-sm);color:var(--text-secondary);margin-bottom:var(--space-4);">
+                Notre chambre double, idéale pour un couple. Espace généreux,
+                ambiance chaleureuse, décoration Belle Époque revisitée.
+              </p>
+              <div class="room-amenities">
+                <span class="amenity-badge">🛁 Douche ou baignoire</span>
+                <span class="amenity-badge">📺 TV LED</span>
+                <span class="amenity-badge">📶 WiFi gratuit</span>
+                <span class="amenity-badge">☕ Plateau courtoisie</span>
+                <span class="amenity-badge">💨 Sèche-cheveux</span>
+                <span class="amenity-badge">📞 Téléphone</span>
+              </div>
+              <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:var(--space-4);">Réserver</a>
+            </div>
+          </article>
+
+          <!-- Chambre Triple -->
+          <article class="room-card reveal delay-300">
+            <div class="card-img img-zoom-container">
+              <img
+                src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=700&q=80"
+                alt="Chambre triple famille Hôtel Le Carnot Wimereux"
+                loading="lazy" width="700" height="480"
+              >
+            </div>
+            <div class="card-body">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:var(--space-3);">
+                <div>
+                  <span class="card-tag">Famille</span>
+                  <h3>Chambre Triple</h3>
+                </div>
+                <div style="text-align:right;">
+                  <div style="font-family:var(--font-display);font-size:var(--text-2xl);font-weight:700;color:var(--color-navy);">105€</div>
+                  <div style="font-size:var(--text-xs);color:var(--text-tertiary);">/nuit</div>
+                </div>
+              </div>
+              <p style="font-size:var(--text-sm);color:var(--text-secondary);margin-bottom:var(--space-4);">
+                Chambre triple parfaite pour une famille ou un groupe. Spacieuse et
+                lumineuse, avec tout le confort nécessaire.
+              </p>
+              <div class="room-amenities">
+                <span class="amenity-badge">🛁 Douche ou baignoire</span>
+                <span class="amenity-badge">📺 TV LED</span>
+                <span class="amenity-badge">📶 WiFi gratuit</span>
+                <span class="amenity-badge">☕ Plateau courtoisie</span>
+                <span class="amenity-badge">👶 Lit bébé possible</span>
+              </div>
+              <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:var(--space-4);">Réserver</a>
+            </div>
+          </article>
+
+          <!-- Suite -->
+          <article class="room-card reveal delay-400" style="border-color:var(--color-gold);">
+            <div style="position:relative;">
+              <div class="card-img img-zoom-container">
+                <img
+                  src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=700&q=80"
+                  alt="Suite luxe Hôtel Le Carnot Wimereux"
+                  loading="lazy" width="700" height="480"
+                >
+              </div>
+              <div style="position:absolute;top:var(--space-4);right:var(--space-4);">
+                <span class="badge badge-gold">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:12px;height:12px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  Coup de cœur
+                </span>
+              </div>
+            </div>
+            <div class="card-body">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:var(--space-3);">
+                <div>
+                  <span class="card-tag">Premium</span>
+                  <h3>Suite</h3>
+                </div>
+                <div style="text-align:right;">
+                  <div style="font-family:var(--font-display);font-size:var(--text-2xl);font-weight:700;color:var(--color-navy);">120€</div>
+                  <div style="font-size:var(--text-xs);color:var(--text-tertiary);">/nuit</div>
+                </div>
+              </div>
+              <p style="font-size:var(--text-sm);color:var(--text-secondary);margin-bottom:var(--space-4);">
+                Notre suite vous offre le meilleur de l'hôtel : espace généreux,
+                balnéothérapie, décoration soignée. Une expérience d'exception.
+              </p>
+              <div class="room-amenities">
+                <span class="amenity-badge">🛁 Baignoire balnéo</span>
+                <span class="amenity-badge">📺 TV LED</span>
+                <span class="amenity-badge">📶 WiFi gratuit</span>
+                <span class="amenity-badge">☕ Plateau courtoisie premium</span>
+                <span class="amenity-badge">🛋️ Salon</span>
+                <span class="amenity-badge">📞 Téléphone</span>
+              </div>
+              <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;margin-top:var(--space-4);">Réserver</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Équipements communs -->
+    <section class="section section-sand" aria-labelledby="equipements-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Dans chaque chambre</span>
+          <h2 id="equipements-title">Les équipements standard</h2>
+          <p>Tous nos logements disposent des équipements essentiels pour un séjour confortable.</p>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:var(--space-4);" class="reveal">
+          <div style="display:flex;align-items:center;gap:var(--space-3);padding:var(--space-4);background:var(--bg-card);border-radius:var(--radius-lg);border:1px solid var(--border-color);">
+            <span style="font-size:var(--text-2xl);">📺</span>
+            <span style="font-size:var(--text-sm);font-weight:var(--font-medium);">Télévision LED</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:var(--space-3);padding:var(--space-4);background:var(--bg-card);border-radius:var(--radius-lg);border:1px solid var(--border-color);">
+            <span style="font-size:var(--text-2xl);">📶</span>
+            <span style="font-size:var(--text-sm);font-weight:var(--font-medium);">WiFi gratuit</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:var(--space-3);padding:var(--space-4);background:var(--bg-card);border-radius:var(--radius-lg);border:1px solid var(--border-color);">
+            <span style="font-size:var(--text-2xl);">🚿</span>
+            <span style="font-size:var(--text-sm);font-weight:var(--font-medium);">Douche ou bain + WC</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:var(--space-3);padding:var(--space-4);background:var(--bg-card);border-radius:var(--radius-lg);border:1px solid var(--border-color);">
+            <span style="font-size:var(--text-2xl);">💨</span>
+            <span style="font-size:var(--text-sm);font-weight:var(--font-medium);">Sèche-cheveux</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:var(--space-3);padding:var(--space-4);background:var(--bg-card);border-radius:var(--radius-lg);border:1px solid var(--border-color);">
+            <span style="font-size:var(--text-2xl);">☕</span>
+            <span style="font-size:var(--text-sm);font-weight:var(--font-medium);">Plateau courtoisie</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:var(--space-3);padding:var(--space-4);background:var(--bg-card);border-radius:var(--radius-lg);border:1px solid var(--border-color);">
+            <span style="font-size:var(--text-2xl);">📞</span>
+            <span style="font-size:var(--text-sm);font-weight:var(--font-medium);">Téléphone</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:var(--space-3);padding:var(--space-4);background:var(--bg-card);border-radius:var(--radius-lg);border:1px solid var(--border-color);">
+            <span style="font-size:var(--text-2xl);">🪟</span>
+            <span style="font-size:var(--text-sm);font-weight:var(--font-medium);">Moquette moelleuse</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:var(--space-3);padding:var(--space-4);background:var(--bg-card);border-radius:var(--radius-lg);border:1px solid var(--border-color);">
+            <span style="font-size:var(--text-2xl);">🔒</span>
+            <span style="font-size:var(--text-sm);font-weight:var(--font-medium);">Coffre-fort</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section-dark" aria-label="Réservation">
+      <div class="container" style="text-align:center;max-width:600px;">
+        <div class="reveal">
+          <span class="section-tag" style="color:var(--color-gold-light);">Réservation directe</span>
+          <h2 style="color:var(--color-white);">Meilleur tarif garanti<br>en réservant ici</h2>
+          <span class="gold-line"></span>
+          <p style="color:rgba(255,255,255,0.72);margin-bottom:var(--space-8);">
+            Annulation gratuite jusqu'à 48h avant l'arrivée (tarif public). Lit supplémentaire à 10€
+            (gratuit pour les enfants de moins de 5 ans).
+          </p>
+          <a href="contact.html" class="btn btn-primary btn-lg">Réserver une chambre</a>
+          <p style="margin-top:var(--space-5);font-size:var(--text-sm);color:rgba(255,255,255,0.5);">
+            <a href="tel:+33321324104" style="color:var(--color-gold-light);">+33 (0)3 21 32 41 04</a>
+            — contact@lecarnot.com
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/interactions.js"></script>
+</body>
+</html>

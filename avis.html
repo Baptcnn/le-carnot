@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Avis clients de l'Hôtel Le Carnot Wimereux — Plus de 1000 avis TripAdvisor. Note 4/5. Lisez les témoignages de nos clients sur hôtel et restaurant.">
+  <title>Avis Clients — Le Carnot Wimereux | Hôtel Villa Des 2 Caps ★★★</title>
+  <link rel="icon" href="assets/favicons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style>
+    .rating-bar-wrap { display:flex; align-items:center; gap:var(--space-3); margin-bottom:var(--space-2); }
+    .rating-bar-label { font-size:var(--text-sm); color:var(--text-secondary); width:60px; flex-shrink:0; }
+    .rating-bar-track { flex:1; height:8px; background:var(--bg-tertiary); border-radius:var(--radius-full); overflow:hidden; }
+    .rating-bar-fill { height:100%; background:var(--color-gold); border-radius:var(--radius-full); }
+    .rating-bar-val { font-size:var(--text-sm); font-weight:600; color:var(--text-primary); width:28px; flex-shrink:0; }
+  </style>
+  <script src="js/theme-toggle.js"></script>
+</head>
+<body>
+
+  <div id="navbar-placeholder"></div>
+
+  <main id="main-content">
+
+    <header class="page-header">
+      <div class="container">
+        <nav aria-label="Fil d'Ariane" class="breadcrumb" style="justify-content:center;">
+          <a href="index.html">Accueil</a>
+          <span class="breadcrumb-sep">/</span>
+          <span aria-current="page">Avis clients</span>
+        </nav>
+        <span class="page-header-tag">Témoignages</span>
+        <h1>Ce que disent<br><em style="font-style:italic;font-family:var(--font-display);">nos clients</em></h1>
+        <p>Plus de 1 000 avis sur TripAdvisor. Une note globale de 4/5 — merci pour votre confiance !</p>
+      </div>
+    </header>
+
+    <!-- Score global -->
+    <section class="section section-sand" aria-labelledby="scores-title">
+      <div class="container">
+        <div style="display:grid;grid-template-columns:auto 1fr;gap:var(--space-16);align-items:center;max-width:800px;margin:0 auto;" class="reveal">
+          <div style="text-align:center;">
+            <div style="font-family:var(--font-display);font-size:5rem;font-weight:700;line-height:1;color:var(--color-navy);">4.0</div>
+            <div style="display:flex;gap:4px;justify-content:center;margin:var(--space-2) 0;color:var(--color-gold);">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:20px;height:20px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:20px;height:20px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:20px;height:20px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:20px;height:20px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="width:20px;height:20px;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <div style="font-size:var(--text-sm);color:var(--text-tertiary);">1 007 avis</div>
+            <div style="font-size:var(--text-xs);color:var(--text-tertiary);margin-top:4px;">TripAdvisor</div>
+          </div>
+          <div>
+            <h2 id="scores-title" class="visually-hidden">Notes par catégorie</h2>
+            <div class="rating-bar-wrap">
+              <span class="rating-bar-label">Excellent</span>
+              <div class="rating-bar-track"><div class="rating-bar-fill" style="width:52%;"></div></div>
+              <span class="rating-bar-val">52%</span>
+            </div>
+            <div class="rating-bar-wrap">
+              <span class="rating-bar-label">Très bien</span>
+              <div class="rating-bar-track"><div class="rating-bar-fill" style="width:28%;"></div></div>
+              <span class="rating-bar-val">28%</span>
+            </div>
+            <div class="rating-bar-wrap">
+              <span class="rating-bar-label">Moyen</span>
+              <div class="rating-bar-track"><div class="rating-bar-fill" style="width:12%;"></div></div>
+              <span class="rating-bar-val">12%</span>
+            </div>
+            <div class="rating-bar-wrap">
+              <span class="rating-bar-label">Médiocre</span>
+              <div class="rating-bar-track"><div class="rating-bar-fill" style="width:5%;"></div></div>
+              <span class="rating-bar-val">5%</span>
+            </div>
+            <div class="rating-bar-wrap">
+              <span class="rating-bar-label">Horrible</span>
+              <div class="rating-bar-track"><div class="rating-bar-fill" style="width:3%;"></div></div>
+              <span class="rating-bar-val">3%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Avis -->
+    <section class="section" aria-labelledby="avis-list-title">
+      <div class="container">
+        <h2 id="avis-list-title" class="visually-hidden">Liste des avis</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:var(--space-6);">
+
+          <article class="testimonial-card reveal delay-100">
+            <div class="testimonial-quote" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg></div>
+            <div class="testimonial-stars" aria-label="5 étoiles">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="testimonial-text">"Un hôtel magnifique avec une atmosphère chaleureuse, idéalement situé. Le restaurant est excellent et le personnel est aux petits soins. Le Welsh était délicieux !"</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">ML</div>
+              <div class="testimonial-info"><strong>Marie-Laure B.</strong><span>TripAdvisor — Octobre 2024</span></div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal delay-200">
+            <div class="testimonial-quote" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg></div>
+            <div class="testimonial-stars" aria-label="5 étoiles">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="testimonial-text">"Très bonne brasserie, chambre spacieuse et propre, personnel très sympa. La localisation en centre de Wimereux est parfaite — tout à pied, la mer à 5 min."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">PD</div>
+              <div class="testimonial-info"><strong>Pierre D.</strong><span>Google — Novembre 2024</span></div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal delay-300">
+            <div class="testimonial-quote" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg></div>
+            <div class="testimonial-stars" aria-label="4 étoiles">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="width:16px;height:16px;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="testimonial-text">"Séjour en famille très agréable. Petit-déjeuner copieux, chambre spacieuse. Les enfants ont adoré. Les plateaux de fruits de mer du restaurant étaient incroyables !"</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">SF</div>
+              <div class="testimonial-info"><strong>Sophie F.</strong><span>Booking.com — Janvier 2025</span></div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal delay-100">
+            <div class="testimonial-quote" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg></div>
+            <div class="testimonial-stars" aria-label="5 étoiles">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="testimonial-text">"Notre séminaire s'est parfaitement déroulé. L'équipe a été très pro, les salles parfaitement équipées, et le déjeuner à la brasserie était excellent. On recommande !"</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">JM</div>
+              <div class="testimonial-info"><strong>Jean-Marc T.</strong><span>TripAdvisor — Décembre 2024</span></div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal delay-200">
+            <div class="testimonial-quote" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg></div>
+            <div class="testimonial-stars" aria-label="5 étoiles">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="testimonial-text">"Amoureux de la Côte d'Opale, nous revenons chaque année au Carnot. La chambre est toujours impeccable, le restaurant toujours aussi bon, l'équipe toujours aussi accueillante."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">CR</div>
+              <div class="testimonial-info"><strong>Claire &amp; Roland</strong><span>TripAdvisor — Août 2024</span></div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal delay-300">
+            <div class="testimonial-quote" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/></svg></div>
+            <div class="testimonial-stars" aria-label="4 étoiles">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="width:16px;height:16px;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <p class="testimonial-text">"Hôtel situé parfaitement en centre-ville de Wimereux. Personnel très sympathique, chambre confortable, literie excellente. La brasserie est vraiment bonne — les moules irréprochables."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">AT</div>
+              <div class="testimonial-info"><strong>Antoine T.</strong><span>Google — Septembre 2024</span></div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section-dark" aria-label="Laisser un avis">
+      <div class="container" style="text-align:center;max-width:560px;">
+        <div class="reveal">
+          <span class="section-tag" style="color:var(--color-gold-light);">Votre avis compte</span>
+          <h2 style="color:var(--color-white);">Vous avez séjourné<br>chez nous ?</h2>
+          <span class="gold-line"></span>
+          <p style="color:rgba(255,255,255,0.72);margin-bottom:var(--space-8);">
+            Partagez votre expérience ! Vos retours nous aident à nous améliorer
+            et guident les futurs voyageurs.
+          </p>
+          <div style="display:flex;gap:var(--space-4);justify-content:center;flex-wrap:wrap;">
+            <a href="https://www.tripadvisor.fr" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">Avis TripAdvisor</a>
+            <a href="https://www.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">Avis Google</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/interactions.js"></script>
+</body>
+</html>

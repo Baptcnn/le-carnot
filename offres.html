@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Offres spéciales & séjours à l'Hôtel Le Carnot Wimereux — Week-end romantique, séjour gastronomique, tarifs préférentiels sur la Côte d'Opale.">
+  <title>Offres Spéciales — Le Carnot Wimereux | Hôtel & Restaurant</title>
+  <link rel="icon" href="assets/favicons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <style>
+    .offer-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-2xl);
+      overflow: hidden;
+      transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+      display: flex;
+      flex-direction: column;
+    }
+    .offer-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-xl); border-color: var(--color-gold); }
+    .offer-badge {
+      display: inline-block;
+      padding: var(--space-1) var(--space-3);
+      background: var(--color-gold);
+      color: var(--color-dark);
+      font-size: var(--text-xs);
+      font-weight: var(--font-bold);
+      letter-spacing: var(--tracking-wider);
+      text-transform: uppercase;
+      border-radius: var(--radius-full);
+      margin-bottom: var(--space-3);
+    }
+    .offer-includes { margin: var(--space-4) 0; display: flex; flex-direction: column; gap: var(--space-2); }
+    .offer-includes li { display: flex; align-items: center; gap: var(--space-2); font-size: var(--text-sm); color: var(--text-secondary); }
+  </style>
+  <script src="js/theme-toggle.js"></script>
+</head>
+<body>
+
+  <div id="navbar-placeholder"></div>
+
+  <main id="main-content">
+
+    <header class="page-header">
+      <div class="container">
+        <nav aria-label="Fil d'Ariane" class="breadcrumb" style="justify-content:center;">
+          <a href="index.html">Accueil</a>
+          <span class="breadcrumb-sep">/</span>
+          <span aria-current="page">Offres spéciales</span>
+        </nav>
+        <span class="page-header-tag">Promotions & Séjours</span>
+        <h1>Nos offres<br><em style="font-style:italic;font-family:var(--font-display);">spéciales</em></h1>
+        <p>Des séjours clé en main pour profiter au maximum de Wimereux et de la Côte d'Opale.</p>
+      </div>
+    </header>
+
+    <!-- Offres grid -->
+    <section class="section" aria-labelledby="offres-list-title">
+      <div class="container">
+        <h2 id="offres-list-title" class="visually-hidden">Liste des offres</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:var(--space-8);">
+
+          <!-- Week-end Romantique -->
+          <article class="offer-card reveal delay-100">
+            <div class="card-img img-zoom-container">
+              <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=700&q=80"
+                   alt="Week-end romantique Wimereux" loading="lazy" width="700" height="420">
+            </div>
+            <div class="card-body" style="display:flex;flex-direction:column;flex:1;">
+              <span class="offer-badge">Populaire</span>
+              <h3>Week-end Romantique</h3>
+              <p style="font-size:var(--text-sm);color:var(--text-secondary);">
+                Deux jours pour vous deux : chambre double, petits-déjeuners inclus,
+                dîner à la brasserie et ambiance Belle Époque.
+              </p>
+              <ul class="offer-includes">
+                <li><span style="color:var(--color-gold);">✓</span> 2 nuits en chambre double</li>
+                <li><span style="color:var(--color-gold);">✓</span> 2 petits-déjeuners par pers.</li>
+                <li><span style="color:var(--color-gold);">✓</span> 1 dîner pour 2 à la brasserie</li>
+                <li><span style="color:var(--color-gold);">✓</span> Bouteille de vin en chambre</li>
+              </ul>
+              <div style="margin-top:auto;padding-top:var(--space-5);">
+                <div style="display:flex;align-items:baseline;gap:var(--space-2);margin-bottom:var(--space-4);">
+                  <span style="font-size:var(--text-xs);color:var(--text-tertiary);">Dès</span>
+                  <span style="font-family:var(--font-display);font-size:var(--text-3xl);font-weight:700;color:var(--color-navy);">220€</span>
+                  <span style="font-size:var(--text-xs);color:var(--text-tertiary);">pour 2 / 2 nuits</span>
+                </div>
+                <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Réserver cette offre</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Séjour Gastronomique -->
+          <article class="offer-card reveal delay-200" style="border-color:var(--color-gold);">
+            <div class="card-img img-zoom-container" style="position:relative;">
+              <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80"
+                   alt="Séjour gastronomique Côte d'Opale" loading="lazy" width="700" height="420">
+              <div style="position:absolute;top:var(--space-4);left:var(--space-4);">
+                <span style="background:var(--color-terracotta);color:white;font-size:var(--text-xs);font-weight:700;padding:4px 12px;border-radius:999px;letter-spacing:0.05em;text-transform:uppercase;">Coup de cœur</span>
+              </div>
+            </div>
+            <div class="card-body" style="display:flex;flex-direction:column;flex:1;">
+              <span class="offer-badge">Gourmet</span>
+              <h3>Séjour Gastronomique</h3>
+              <p style="font-size:var(--text-sm);color:var(--text-secondary);">
+                Découvrez la cuisine de la Côte d'Opale : moules, welsh, plateaux de fruits de mer…
+                Un séjour savoureux au Carnot.
+              </p>
+              <ul class="offer-includes">
+                <li><span style="color:var(--color-gold);">✓</span> 1 nuit en chambre confort</li>
+                <li><span style="color:var(--color-gold);">✓</span> Petit-déjeuner copieux inclus</li>
+                <li><span style="color:var(--color-gold);">✓</span> Dîner "Menu Mer" pour 2</li>
+                <li><span style="color:var(--color-gold);">✓</span> Plateau de fromages offert</li>
+              </ul>
+              <div style="margin-top:auto;padding-top:var(--space-5);">
+                <div style="display:flex;align-items:baseline;gap:var(--space-2);margin-bottom:var(--space-4);">
+                  <span style="font-size:var(--text-xs);color:var(--text-tertiary);">Dès</span>
+                  <span style="font-family:var(--font-display);font-size:var(--text-3xl);font-weight:700;color:var(--color-navy);">165€</span>
+                  <span style="font-size:var(--text-xs);color:var(--text-tertiary);">pour 2 / 1 nuit</span>
+                </div>
+                <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Réserver cette offre</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Séjour Famille -->
+          <article class="offer-card reveal delay-300">
+            <div class="card-img img-zoom-container">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=700&q=80"
+                   alt="Séjour famille plage Wimereux" loading="lazy" width="700" height="420">
+            </div>
+            <div class="card-body" style="display:flex;flex-direction:column;flex:1;">
+              <span class="offer-badge">Famille</span>
+              <h3>Séjour en Famille</h3>
+              <p style="font-size:var(--text-sm);color:var(--text-secondary);">
+                Les enfants aussi méritent des vacances de rêve ! Offre famille avec chambre triple,
+                enfants et chiens bienvenus.
+              </p>
+              <ul class="offer-includes">
+                <li><span style="color:var(--color-gold);">✓</span> Chambre triple ou suites</li>
+                <li><span style="color:var(--color-gold);">✓</span> Enfants -5 ans gratuits</li>
+                <li><span style="color:var(--color-gold);">✓</span> Petit-déjeuner pour toute la famille</li>
+                <li><span style="color:var(--color-gold);">✓</span> Lit bébé sur demande</li>
+              </ul>
+              <div style="margin-top:auto;padding-top:var(--space-5);">
+                <div style="display:flex;align-items:baseline;gap:var(--space-2);margin-bottom:var(--space-4);">
+                  <span style="font-size:var(--text-xs);color:var(--text-tertiary);">Dès</span>
+                  <span style="font-family:var(--font-display);font-size:var(--text-3xl);font-weight:700;color:var(--color-navy);">105€</span>
+                  <span style="font-size:var(--text-xs);color:var(--text-tertiary);">/nuit (triple)</span>
+                </div>
+                <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Réserver cette offre</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Séjour Solo / Télétravail -->
+          <article class="offer-card reveal delay-400">
+            <div class="card-img img-zoom-container">
+              <img src="https://images.unsplash.com/photo-1527192491265-7e15c55b1ed2?w=700&q=80"
+                   alt="Télétravail co-working Wimereux" loading="lazy" width="700" height="420">
+            </div>
+            <div class="card-body" style="display:flex;flex-direction:column;flex:1;">
+              <span class="offer-badge">Workation</span>
+              <h3>Séjour Télétravail</h3>
+              <p style="font-size:var(--text-sm);color:var(--text-secondary);">
+                Travaillez depuis la Côte d'Opale ! Chambre confortable, espace co-working
+                et brasserie à disposition.
+              </p>
+              <ul class="offer-includes">
+                <li><span style="color:var(--color-gold);">✓</span> Chambre simple dès 75€/nuit</li>
+                <li><span style="color:var(--color-gold);">✓</span> Accès co-working inclus</li>
+                <li><span style="color:var(--color-gold);">✓</span> WiFi haut débit</li>
+                <li><span style="color:var(--color-gold);">✓</span> Tarif dégressif -7 nuits</li>
+              </ul>
+              <div style="margin-top:auto;padding-top:var(--space-5);">
+                <div style="display:flex;align-items:baseline;gap:var(--space-2);margin-bottom:var(--space-4);">
+                  <span style="font-size:var(--text-xs);color:var(--text-tertiary);">Dès</span>
+                  <span style="font-family:var(--font-display);font-size:var(--text-3xl);font-weight:700;color:var(--color-navy);">75€</span>
+                  <span style="font-size:var(--text-xs);color:var(--text-tertiary);">/nuit</span>
+                </div>
+                <a href="contact.html" class="btn btn-primary" style="width:100%;justify-content:center;">Réserver cette offre</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Avantages résa directe -->
+    <section class="section section-dark" aria-labelledby="avantages-title">
+      <div class="container" style="text-align:center;max-width:700px;">
+        <div class="reveal">
+          <span class="section-tag" style="color:var(--color-gold-light);">Réservation directe</span>
+          <h2 id="avantages-title" style="color:var(--color-white);">Pourquoi réserver directement ?</h2>
+          <span class="gold-line"></span>
+        </div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:var(--space-6);margin-top:var(--space-10);">
+          <div class="reveal delay-100" style="padding:var(--space-6);background:rgba(255,255,255,0.05);border-radius:var(--radius-xl);border:1px solid rgba(255,255,255,0.1);">
+            <div style="font-size:var(--text-3xl);margin-bottom:var(--space-3);">💰</div>
+            <strong style="color:var(--color-gold-light);">Meilleur prix</strong>
+            <p style="color:rgba(255,255,255,0.65);font-size:var(--text-sm);margin-top:var(--space-2);">Tarif garanti sans commission</p>
+          </div>
+          <div class="reveal delay-200" style="padding:var(--space-6);background:rgba(255,255,255,0.05);border-radius:var(--radius-xl);border:1px solid rgba(255,255,255,0.1);">
+            <div style="font-size:var(--text-3xl);margin-bottom:var(--space-3);">🚫</div>
+            <strong style="color:var(--color-gold-light);">Annulation souple</strong>
+            <p style="color:rgba(255,255,255,0.65);font-size:var(--text-sm);margin-top:var(--space-2);">Gratuite jusqu'à 48h avant</p>
+          </div>
+          <div class="reveal delay-300" style="padding:var(--space-6);background:rgba(255,255,255,0.05);border-radius:var(--radius-xl);border:1px solid rgba(255,255,255,0.1);">
+            <div style="font-size:var(--text-3xl);margin-bottom:var(--space-3);">🤝</div>
+            <strong style="color:var(--color-gold-light);">Contact direct</strong>
+            <p style="color:rgba(255,255,255,0.65);font-size:var(--text-sm);margin-top:var(--space-2);">Équipe réactive et attentionnée</p>
+          </div>
+        </div>
+        <div style="margin-top:var(--space-12);" class="reveal">
+          <a href="contact.html" class="btn btn-primary btn-lg">Réserver en direct</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/interactions.js"></script>
+</body>
+</html>
